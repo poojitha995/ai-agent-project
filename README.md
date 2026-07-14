@@ -1,1 +1,1 @@
-# ai-agent-project
+# ai-event-planning-agent
